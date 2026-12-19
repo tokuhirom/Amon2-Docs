@@ -1,2 +1,0 @@
-# The haiku-based layout in source/_templates needs Sphinx < 7.
-sphinx==6.2.1

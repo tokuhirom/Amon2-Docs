@@ -11,12 +11,13 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # Use the Python installed by mise instead of letting uv download one.
+      UV_PYTHON_DOWNLOADS: never
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: '3.13'
-      - run: pip install -r requirements.txt
+      # Installs Python and uv as locked in mise.toml / mise.lock.
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
       # Build into a scratch directory; docs/ is the published copy and is
       # updated by "make html".
-      - run: sphinx-build -W -b html -d build/doctrees source build/html
+      - run: uv run --locked sphinx-build -W -b html -d build/doctrees source build/html

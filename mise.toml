@@ -1,0 +1,8 @@
+[tools]
+python = "3.13"
+uv = "0.14.0"
+
+[settings]
+# Keep mise.lock up to date and install only what it records.
+lockfile = true
+locked = true

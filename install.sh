@@ -1,2 +1,3 @@
 #!/bin/bash
-pip install -r requirements.txt
+mise install
+uv sync --locked
