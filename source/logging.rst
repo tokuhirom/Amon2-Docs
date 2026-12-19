@@ -20,5 +20,5 @@ And use it as::
 
 You can customize the output format with `$Log::Minimal::PRINT`. And you can select the log level with `$Log::Minimal::LOG_LEVEL`.
 
-For more details, please access to `Log::Minimal <http://search.cpan.org/perldoc?Log::Minimal>`_ pod.
+For more details, please access to `Log::Minimal <http://search.cpan.org/perldoc?Log::Minimal>`__ pod.
 

@@ -47,5 +47,5 @@ And you can access instance of HTTP::Session by calling ``$c->session``. Here is
         return $c->create_response(200, ['Content-Type' => 'text/plain'], [$cnt]);
     };
 
-For more details, please look `HTTP::Session <http://search.cpan.org/dist/HTTP-Session/>`_ and `Amon2::Plugin::Web::HTTPSession <http://search.cpan.org/perldoc?Amon2::Plugin::Web::HTTPSession>`_.
+For more details, please look `HTTP::Session <http://search.cpan.org/dist/HTTP-Session/>`__ and `Amon2::Plugin::Web::HTTPSession <http://search.cpan.org/perldoc?Amon2::Plugin::Web::HTTPSession>`_.
 

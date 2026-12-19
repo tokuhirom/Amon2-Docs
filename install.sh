@@ -1,2 +1,2 @@
 #!/bin/bash
-yum install -y python-sphinx
+pip install -r requirements.txt
