@@ -49,7 +49,9 @@ copyright = u'2011, tokuhirom'
 # built documents.
 #
 # The short X.Y version.
-version = subprocess.Popen(['perl', '-e' 'use Amon2; print $Amon2::VERSION'], stdout=subprocess.PIPE).communicate()[0]
+# Take the version from the installed Amon2. Decode it so that Sphinx on
+# Python 3 gets a str, and leave it empty when Amon2 is not installed.
+version = subprocess.Popen(['perl', '-e' 'use Amon2; print $Amon2::VERSION'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL).communicate()[0].decode('utf-8').strip()
 # version='3.27'
 # The full version, including alpha/beta/rc tags.
 release = version
