@@ -1,5 +1,14 @@
 This is a source of http://amon.64p.org/
 
+How do I build the HTML?
+------------------------
+
+Python and [uv](https://docs.astral.sh/uv/) are managed by [mise](https://mise.jdx.dev/)
+(`mise.toml`, `mise.lock`), and Sphinx by uv (`pyproject.toml`, `uv.lock`):
+
+    % mise install
+    % make html
+
 How do I check spelling?
 ------------------------
 
