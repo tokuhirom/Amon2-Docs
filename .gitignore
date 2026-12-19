@@ -2,4 +2,4 @@ build/
 *.bak
 /.vscode/
 *.iml
-/.idea/
+/.idea//.venv/

@@ -1,0 +1,6 @@
+[tools]
+python = "3.13"
+uv = "0.14.0"
+
+[settings]
+lockfile = true

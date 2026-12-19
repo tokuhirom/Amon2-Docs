@@ -1,0 +1,12 @@
+[project]
+name = "amon2-docs"
+version = "0"
+description = "Source of the Amon2 documentation site"
+requires-python = ">=3.13"
+dependencies = [
+    # The haiku-based layout in source/_templates needs Sphinx < 7.
+    "sphinx>=6.2.1,<7",
+]
+
+[tool.uv]
+package = false
